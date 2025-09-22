@@ -1,0 +1,7 @@
+{
+  "ship_id": "S-001",
+  "name": "MV Example",
+  "capacity_passengers": 3000,
+  "operating_cost_per_day": 200000,
+  "average_ticket_price": 800
+}

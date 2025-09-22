@@ -1,0 +1,4 @@
+port_id,port_name,country,base_fee_per_call,max_calls_per_day,lat,lon
+1,Miami,USA,80000,4,25.7617,-80.1918
+2,Key West,USA,20000,3,24.5551,-81.7800
+3,Roatan,Honduras,15000,2,16.3306,-86.5376
